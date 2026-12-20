@@ -35,4 +35,8 @@ Completion: Once the process is complete, the program informs the user that the 
 ## Customization:
 The source code provided allows for easy customization. You can adjust column names, modify the merge logic, or expand the application to handle additional business logic specific to your workflow. This flexibility makes the application adaptable to various business needs, ensuring seamless integration between your NetSuite/Celigo system and Amazon FBA operations.
 
+## License
+
+Original work in this repository is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Amazon, NetSuite, Celigo, and other third-party materials remain subject to their respective terms and rights.
+
 
